@@ -13,8 +13,17 @@ public class CustomBeanPostProcessor implements BeanPostProcessor{
 		
 		
 		System.out.println("inside the postprocesser before initialization");
+		
 		return bean;
 	}
+
+	@Override
+	public @Nullable Object postProcessAfterInitialization(Object bean, String beanName) throws BeansException {
+		// TODO Auto-generated method stub
+		System.out.println("inside the postprocesser after  initialization");
+		return bean;
+	}
+	
 
 	
 	
