@@ -1,4 +1,4 @@
-package springbeanpostprocesser;
+package profile_deep_dive_component;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
@@ -20,11 +20,11 @@ import org.springframework.web.context.WebApplicationContext;
 public class StarterApp  {
 	
 	public static void main(String[] args) {
-SpringApplication springapplication =new SpringApplication(Appconfig.class);
-		
-		ConfigurableApplicationContext container = springapplication.run(args);
-		
-//		AnnotationConfigApplicationContext container1=new AnnotationConfigApplicationContext ();
+//SpringApplication springapplication =new SpringApplication(Appconfig.class);
+//		
+//		ConfigurableApplicationContext container = springapplication.run(args);
+//		
+		AnnotationConfigApplicationContext container1=new AnnotationConfigApplicationContext (Appconfig.class);
 		System.out.println("hello");
        
     }

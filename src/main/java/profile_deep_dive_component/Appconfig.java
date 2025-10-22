@@ -1,4 +1,4 @@
-package springbeanpostprocesser;
+package profile_deep_dive_component;
 
 import org.springframework.beans.BeansException;
 import org.springframework.beans.factory.config.BeanFactoryPostProcessor;
@@ -13,23 +13,7 @@ import org.springframework.context.annotation.Configuration;
 public class Appconfig{
 
 	
-	@Bean
-	public static  CustormBeanFactoryPostProcessor  BeanFactoryPostProcessor() {
-		  return new  CustormBeanFactoryPostProcessor ();
-	
 
-	}
-	@Bean(initMethod="init")
-	public Laptop laptop() {
-		return new Laptop();
-	}
-	
-	@Bean
-	public CustomBeanPostProcessor postprocessing() {
-		 return new CustomBeanPostProcessor();
-	}
-	
-	
 	
 	
 	
